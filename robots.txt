@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://nuryai.github.io/bahar-hojamuhammedowa/sitemap.xml
